@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="Thunderbird-Outlook · Verde Terminal cover" width="100%" />
+</p>
+
 [🇺🇸 English](README.md) | **🇧🇷 Português**
 
 # Migrador Thunderbird ⇄ Outlook
