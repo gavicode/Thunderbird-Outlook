@@ -6,7 +6,7 @@
 
 # Thunderbird ⇄ Outlook
 
-[![CI](https://github.com/gavicoding/Thunderbird-Outlook/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/Thunderbird-Outlook/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/Thunderbird-Outlook/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/Thunderbird-Outlook/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D6.svg)](https://www.microsoft.com/windows)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
